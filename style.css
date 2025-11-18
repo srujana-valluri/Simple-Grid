@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 20px;
+}
+
+/* All Boxes */
+.box {
+    height: 150px;
+    color: white;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* Individual Box Colors */
+.box1 { background: #00CFFF; }
+.box2 { background: #FF4F00; }
+.box3 { background: #3F7FFF; }
+.box4 { background: #FFD700; }
+.box5 { background: #A32EFF; }
+.box6 { background: #32CD32; }
+.box7 { background: #FF8A65; }
+.box8 { background: #26A69A; }
+.box9 { background: #700000; }
